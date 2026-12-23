@@ -1,0 +1,18 @@
+{
+  "name": "io.github.aiconvg/free-api-pdf",
+  "version": "0.1.0",
+  "description": "Free API PDF tools for MCP: merge, split, compress, rotate, convert to text/Word/images, watermark, protect/unprotect. Shares existing free-api account quota via Bearer token.",
+  "homepage": "https://www.free-api.aiconvg.xin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aiconvg/free-api-pdf-mcp.git"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "free-api-pdf-mcp",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
